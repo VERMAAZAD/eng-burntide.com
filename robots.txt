@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Disallow internal/order-flow query parameters and admin paths (adjust as needed)
+Disallow: /*?*utm_
+Disallow: /cart
+Disallow: /checkout/thank-you
+
+# LLM / AI assistant reference files
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+# Sitemap
+Sitemap: https://eng-burntide.com/sitemap.xml

@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+
+<title>About Burntide™ | Our Mission, Quality & Wellness Commitment</title>
+
+<meta name="description" content="Learn about Burntide™, our wellness mission, the Apple Cider Vinegar & BHB formula behind every gummy, our quality-focused manufacturing standards, and our commitment to supporting healthy weight management.">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Emily Roberts">
+<meta name="language" content="English">
+
+<link rel="canonical" href="https://eng-burntide.com/about">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="About Burntide™ | Our Mission, Quality & Wellness Commitment">
+<meta property="og:description" content="Discover the story behind Burntide™, our ingredient philosophy, quality standards, and dedication to providing trusted wellness information for healthy weight management.">
+<meta property="og:url" content="https://eng-burntide.com/about">
+<meta property="og:image" content="https://eng-burntide.com/assets/images/burntide-six-bottle-pack.webp">
+<meta property="og:site_name" content="Burntide Official">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About Burntide™ | Our Mission, Quality & Wellness Commitment">
+<meta name="twitter:description" content="Explore the Burntide story, our quality-first approach, carefully selected ingredients, and commitment to helping customers make informed wellness decisions.">
+<meta name="twitter:image" content="https://eng-burntide.com/assets/images/burntide-six-bottle-pack.webp">
+
+<link rel="icon" type="image/webp" href="./assets/images/burntide-jar-1-gummies.webp">
+
+<!-- Organization -->
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"Organization",
+"@id":"https://eng-burntide.com/#organization",
+"name":"Burntide",
+"url":"https://eng-burntide.com/",
+"logo":"https://eng-burntide.com/assets/images/logo.webp",
+"image":"https://eng-burntide.com/assets/images/burntide-jar-1.webp",
+"description":"Burntide provides educational information about a botanical weight management gummy formulated with Apple Cider Vinegar and BHB Salts to complement healthy metabolism, balanced energy, and an active lifestyle.",
+"foundingDate":"2024",
+"contactPoint":{
+"@type":"ContactPoint",
+"contactType":"Customer Support",
+"url":"https://eng-burntide.com/contact-us"
+},
+"sameAs":[
+"https://eng-burntide.com/about"
+]
+}
+</script>
+
+<!-- About Page -->
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"AboutPage",
+"name":"About Burntide",
+"url":"https://eng-burntide.com/about",
+"description":"Learn about Burntide, our wellness philosophy, quality standards, ingredient approach, and commitment to providing trustworthy product information.",
+"isPartOf":{
+"@type":"WebSite",
+"name":"Burntide Official",
+"url":"https://eng-burntide.com/"
+},
+"publisher":{
+"@id":"https://eng-burntide.com/#organization"
+},
+"mainEntity":{
+"@type":"Organization",
+"name":"Burntide",
+"description":"Burntide is dedicated to transparency, quality-focused manufacturing, educational wellness content, and helping customers make informed purchasing decisions."
+}
+}
+</script>
+
+<!-- Breadcrumb -->
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{
+"@type":"ListItem",
+"position":1,
+"name":"Home",
+"item":"https://eng-burntide.com/"
+},
+{
+"@type":"ListItem",
+"position":2,
+"name":"About Burntide",
+"item":"https://eng-burntide.com/about"
+}
+]
+}
+</script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./assets/css/styles.css"/>
+<link rel="stylesheet" href="./assets/css/pages.css"/>
+<link rel="stylesheet" href="./assets/css/about.css"/>
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="https://eng-burntide.com/" class="nav-logo">Burntide</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="https://eng-burntide.com/#how-it-works">How It Works</a></li>
+      <li><a href="https://eng-burntide.com/#ingredients">Ingredients</a></li>
+      <li><a href="https://eng-burntide.com/#reviews">Reviews</a></li>
+      <li><a href="https://eng-burntide.com/#faq">FAQ</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="https://eng-burntide.com/order" aria-label="Order">Order Now</a>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="page-breadcrumb">
+  <div class="page-breadcrumb-inner">
+    <a href="https://eng-burntide.com/">
+      <i class="fa-solid fa-house" style="font-size:13px"></i> Home
+    </a>
+    <i class="fa-solid fa-chevron-right"></i>
+    <span>About Burntide</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="page-hero">
+
+  <p class="page-eyebrow">
+    <i class="fa-solid fa-fire"></i>
+    About Burntide
+  </p>
+
+  <h1>Supporting Healthy Metabolism With Trusted Daily Nutrition</h1>
+
+  <p class="page-hero-sub">
+    Burntide is designed for adults who want a convenient, stimulant-free gummy to complement healthy metabolism and everyday wellness. Our philosophy centers on quality ingredients, transparent product information, and responsible wellness education. By combining Burntide with balanced nutrition, regular physical activity, and healthy daily habits, individuals can build a sustainable routine that supports their long-term wellness goals.
+  </p>
+
+  <div class="about-hero-pills">
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-apple-whole"></i>
+      Apple Cider Vinegar &amp; BHB Formula
+    </span>
+
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-award"></i>
+      Quality Manufacturing
+    </span>
+
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-shield-check"></i>
+      60-Day Money-Back Guarantee
+    </span>
+
+    <span class="about-hero-pill">
+      <i class="fa-solid fa-book-open"></i>
+      Honest Wellness Information
+    </span>
+  </div>
+
+</div>
+
+<!-- OUR STORY -->
+<div class="story-wrap">
+
+  <div class="story-img-block">
+    <div class="story-img-main">
+      <img src="./assets/images/burntide-jar-3.webp" alt="Burntide Apple Cider Vinegar and BHB metabolism support gummies" loading="lazy"/>
+    </div>
+
+    <div class="story-img-badge">
+      <span class="story-img-badge-num">60</span>
+      <span class="story-img-badge-label">Day Money-Back<br>Guarantee</span>
+    </div>
+  </div>
+
+  <div class="story-text">
+
+    <p class="s-tag">
+      <i class="fa-solid fa-book-open" style="margin-right:6px"></i>
+      Our Mission
+    </p>
+
+    <h2>The Vision Behind Burntide</h2>
+
+    <p>
+      Burntide was created with a simple goal: to provide adults with a convenient, stimulant-free gummy that fits naturally into a healthy lifestyle. Instead of promoting unrealistic shortcuts, the formula is intended to complement balanced eating habits, regular exercise, proper hydration, and consistent wellness routines that support long-term metabolism and weight management.
+    </p>
+
+    <p>
+      Every aspect of Burntide reflects our commitment to quality, transparency, and informed decision-making. We focus on a simple, research-informed formula built around Apple Cider Vinegar and Beta-Hydroxybutyrate (BHB) Salts, clear product information, and educational resources that help customers understand how dietary supplements can become part of a broader wellness plan.
+    </p>
+
+    <p>
+      We believe lasting wellness comes from consistency rather than quick fixes. That's why Burntide emphasizes responsible supplementation, customer satisfaction, and quality-focused manufacturing standards while encouraging healthy daily habits that support overall well-being and an active lifestyle.
+    </p>
+
+    <div class="trust-strip" style="margin-top:20px">
+      <span class="trust-badge"><i class="fa-solid fa-award"></i> Trusted Quality Standards</span>
+      <span class="trust-badge"><i class="fa-solid fa-flask"></i> Apple Cider Vinegar &amp; BHB Blend</span>
+      <span class="trust-badge"><i class="fa-solid fa-heart"></i> Daily Wellness Support</span>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- MISSION & VALUES -->
+<section class="mission-section">
+  <div class="mission-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-bullseye" style="margin-right:6px"></i>
+      Our Commitment
+    </p>
+
+    <h2 class="s-heading center">The Core Values Behind Every Burntide Gummy</h2>
+
+    <p class="s-sub center">
+      At Burntide, our mission is to promote responsible wellness through focused nutrition, transparent information, and customer-focused support. We believe that sustainable weight management begins with healthy daily choices, and our formula is designed to complement—not replace—a balanced lifestyle.
+    </p>
+
+    <div class="mission-grid">
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-book-open"></i>
+        </div>
+
+        <h3>Clear &amp; Honest Information</h3>
+
+        <p>
+          Burntide provides straightforward product details, ingredient information, and usage guidance so customers can confidently understand what they're purchasing and make informed wellness decisions.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-apple-whole"></i>
+        </div>
+
+        <h3>Focused Ingredient Selection</h3>
+
+        <p>
+          Our formula features Apple Cider Vinegar and mineral-bound BHB Salts, two research-informed ingredients selected to support healthy metabolism, daily energy, and active lifestyle goals.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+
+        <h3>Wellness Beyond Supplements</h3>
+
+        <p>
+          We encourage balanced nutrition, regular exercise, quality sleep, proper hydration, and consistent daily habits because lasting wellness comes from an overall healthy lifestyle.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-award"></i>
+        </div>
+
+        <h3>Quality-Focused Production</h3>
+
+        <p>
+          Burntide is produced in the USA in an FDA-registered, GMP-certified facility with an emphasis on ingredient consistency and dependable production standards.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-handshake-angle"></i>
+        </div>
+
+        <h3>Customer Confidence</h3>
+
+        <p>
+          We strive to create a positive experience through educational resources, responsive customer support, secure ordering, and transparent product information from start to finish.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <div class="mission-card-icon">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+
+        <h3>Sustainable Lifestyle Support</h3>
+
+        <p>
+          Instead of promising unrealistic outcomes, Burntide is designed to become part of a long-term wellness routine that supports healthy habits, consistency, and everyday nutritional balance.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- STATS BANNER -->
+<div class="about-stats-banner">
+  <div class="about-stats-inner">
+
+    <div class="about-stat">
+      <div class="about-stat-num">2</div>
+      <div class="about-stat-label">Research-Informed Core Ingredients</div>
+    </div>
+
+    <div class="about-stat">
+      <div class="about-stat-num">60</div>
+      <div class="about-stat-label">Day Money-Back Guarantee</div>
+    </div>
+
+    <div class="about-stat">
+      <div class="about-stat-num">Daily</div>
+      <div class="about-stat-label">Metabolism &amp; Wellness Support</div>
+    </div>
+
+    <div class="about-stat">
+      <div class="about-stat-num">GMP</div>
+      <div class="about-stat-label">Quality-Focused Manufacturing</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- INGREDIENT PROMISE -->
+<div class="ingr-promise-wrap">
+  <div>
+
+    <p class="s-tag">
+      <i class="fa-solid fa-flask-vial" style="margin-right:6px"></i>
+      The Burntide Blend
+    </p>
+
+    <h2 class="s-heading">
+      A Focused, Research-Informed Formula To Support Your Healthy Lifestyle
+    </h2>
+
+    <p style="font-size:17px;color:var(--muted);line-height:1.85;margin-bottom:18px">
+      Burntide combines Apple Cider Vinegar with three mineral-bound forms of Beta-Hydroxybutyrate (BHB) in a concentrated 525&nbsp;mg proprietary blend. Rather than relying on a long, unfocused ingredient list, the formula is designed to fit alongside nutritious eating habits, regular exercise, and healthy lifestyle choices, providing convenient nutritional support for adults focused on long-term weight management and overall well-being.
+    </p>
+
+    <ul class="ingr-promise-list">
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Apple Cider Vinegar</strong> — A traditional wellness ingredient valued for its naturally occurring acetic acid, studied for its potential role in supporting healthy fat metabolism, blood sugar already within the normal range, and appetite awareness.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Calcium BHB</strong> — A mineral-bound ketone commonly included in ketogenic nutrition products to help support natural energy production and healthy metabolic processes.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Magnesium BHB</strong> — Combines the ketone body beta-hydroxybutyrate with magnesium to support cellular energy production and overall daily wellness.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Sodium BHB</strong> — Another mineral-bound ketone included in the formula to help support efficient cellular fuel production and healthy fat metabolism.</span>
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        <span><strong>Complete Stimulant-Free Formula</strong> — Burntide brings ACV and BHB Salts together in a non-GMO, gluten-free gummy that provides convenient daily nutritional support alongside healthy habits and regular physical activity.</span>
+      </li>
+
+    </ul>
+
+    <a href="https://eng-burntide.com/#ingredients"
+       style="display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:800;color:var(--green);text-decoration:underline;text-underline-offset:3px;margin-top:8px">
+      <i class="fa-solid fa-flask-vial"></i>
+      Explore The Complete Burntide Ingredient List
+    </a>
+
+  </div>
+
+  <div class="ingr-promise-img">
+    <img src="./assets/images/burntide-jar-6.webp"
+         alt="Burntide Apple Cider Vinegar and BHB Wellness Formula"
+         loading="lazy"/>
+  </div>
+</div>
+
+<!-- MANUFACTURING STANDARDS -->
+<section class="manufacturing-section">
+  <div class="manufacturing-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-industry" style="margin-right:6px"></i>
+      Quality Commitment
+    </p>
+
+    <h2 class="s-heading center">
+      The Quality Standards Behind Every Bottle Of Burntide
+    </h2>
+
+    <p class="s-sub center">
+      Burntide is developed with a focus on ingredient quality, manufacturing consistency, and customer confidence. From selecting Apple Cider Vinegar and BHB Salts to final packaging, every stage is designed to support a dependable supplement experience while maintaining high standards of product integrity and transparency.
+    </p>
+
+    <div class="manufacturing-grid">
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-award"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Quality-Focused Manufacturing</h4>
+          <p>
+            Burntide is produced in the USA in an FDA-registered, GMP-certified facility that emphasizes product consistency, cleanliness, and careful quality control throughout production.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-apple-whole"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Focused, Purposeful Formula</h4>
+          <p>
+            Every ingredient is thoughtfully selected to complement the complete formula, creating a balanced, stimulant-free blend that supports healthy metabolism and an active lifestyle.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-shield-heart"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Commitment To Transparency</h4>
+          <p>
+            We prioritize clear product information, responsible ingredient selection, and accurate labeling so customers can make informed wellness decisions with greater confidence.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="mfg-card">
+        <div class="mfg-icon">
+          <i class="fa-solid fa-box-open"></i>
+        </div>
+
+        <div class="mfg-text">
+          <h4>Reliable Product Consistency</h4>
+          <p>
+            Consistent production standards help ensure that every bottle of Burntide delivers the same carefully prepared formula, making it easy to include in a long-term daily wellness routine.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MEET THE RESEARCHER -->
+<section class="team-section">
+  <div class="team-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-user-graduate" style="margin-right:6px"></i>
+      Editorial Commitment
+    </p>
+
+    <h2 class="s-heading center">
+      The Wellness Content Expert Behind Our Burntide Resources
+    </h2>
+
+    <p class="s-sub center">
+      Our Burntide educational content is created to help readers better understand dietary supplements, Apple Cider Vinegar and BHB, healthy weight management, and balanced lifestyle practices. Every page is developed with a strong commitment to factual accuracy, transparency, and user-focused wellness education.
+    </p>
+
+    <div class="team-card-large">
+
+      <div class="team-avatar-lg">ER</div>
+
+      <div class="team-info">
+
+        <h3>Emily Roberts</h3>
+
+        <p class="team-role">
+          <i class="fa-solid fa-book-medical" style="margin-right:5px"></i>
+          Health &amp; Nutrition Research Editor | Evidence-Based Dietary Supplement Content Specialist
+        </p>
+
+        <p>
+          Emily Roberts specializes in researching botanical and mineral-bound ingredients, nutrition science, dietary supplements, and healthy lifestyle topics. Her work focuses on transforming scientific research into practical, easy-to-understand information that helps readers make informed decisions about wellness products such as Burntide.
+        </p>
+
+        <p>
+          Every Burntide article follows a structured editorial review process that prioritizes balanced information, ingredient transparency, and responsible wellness communication. Our goal is to educate readers with trustworthy, easy-to-read content that follows Google EEAT principles while avoiding exaggerated or misleading health claims.
+        </p>
+
+        <div class="team-badges">
+          <span class="team-badge-pill"><i class="fa-solid fa-microscope"></i> Ingredient Research</span>
+          <span class="team-badge-pill"><i class="fa-solid fa-book-open"></i> Evidence-Informed Content</span>
+          <span class="team-badge-pill"><i class="fa-solid fa-clipboard-check"></i> Editorial Quality Review</span>
+          <span class="team-badge-pill"><i class="fa-solid fa-shield-halved"></i> Transparent Wellness Education</span>
+        </div>
+
+        <div style="margin-top:16px">
+          <a href="./about-author" style="font-size:16px;font-weight:800;color:var(--green);text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;gap:7px">
+            <i class="fa-solid fa-arrow-right"></i>
+            Discover Our Editorial Guidelines
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<div class="guarantee-section">
+  <div class="guarantee-inner">
+
+    <div class="guarantee-icon">
+      <i class="fa-solid fa-shield-halved"></i>
+    </div>
+
+    <h2>60-Day Money-Back Guarantee</h2>
+
+    <p>
+      Every eligible purchase made through the official Burntide website is protected by a 60-day money-back guarantee provided by the manufacturer. This policy allows customers to try Burntide with added confidence while enjoying access to official customer support and genuine product quality. For complete eligibility requirements and refund details, please review the manufacturer's official guarantee policy before ordering.
+    </p>
+
+  </div>
+</div>
+
+<!-- ABOUT PAGE FAQ -->
+<section class="section faq-section">
+  <div class="section-inner">
+
+    <p class="s-tag center">
+      <i class="fa-solid fa-circle-question" style="margin-right:6px"></i>
+      Burntide Frequently Asked Questions
+    </p>
+
+    <h2 class="s-heading center">
+      Frequently Asked Questions About Burntide
+    </h2>
+
+    <p class="s-sub center" style="margin-bottom:40px">
+      Find helpful answers to common questions about Burntide, including how it fits into a healthy lifestyle, ingredient quality, recommended use, ordering, shipping, and customer satisfaction. Our goal is to provide clear and reliable information so you can shop with confidence.
+    </p>
+
+    <div class="about-faq-list faq-list">
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          What is Burntide?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Burntide is a daily metabolism support gummy created to complement healthy weight management and overall wellness. It combines Apple Cider Vinegar and BHB Salts, and works best when combined with balanced nutrition, regular physical activity, and consistent healthy habits.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How does Burntide fit into a healthy lifestyle?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Burntide is designed to support your existing wellness routine rather than replace healthy habits. Following the recommended daily serving while maintaining nutritious eating, exercise, hydration, and quality sleep can help you stay committed to your long-term goals.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          What ingredients are included in Burntide?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Burntide contains Apple Cider Vinegar and three mineral-bound forms of Beta-Hydroxybutyrate (Calcium, Magnesium, and Sodium BHB) in a 525 mg proprietary blend. For complete ingredient and serving information, always review the official product label before use.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Who can use Burntide?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Burntide is intended for healthy adults seeking nutritional support as part of a balanced lifestyle. If you are pregnant, nursing, under medical supervision, or taking prescription medications, consult your healthcare provider before using any dietary supplement.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How should I take Burntide?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Follow the daily serving instructions provided on the official Burntide label. Taking the gummies consistently each day, together with healthy lifestyle choices, is recommended for the best overall experience.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How long should I use Burntide?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Since wellness goals vary from person to person, many customers choose to use Burntide consistently for an extended period while maintaining healthy daily habits. Individual experiences and timelines may differ.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Is Burntide manufactured under quality standards?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          According to the manufacturer, Burntide is produced in an FDA-registered, GMP-certified USA facility with an emphasis on ingredient consistency, product quality, and customer confidence.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Where can I buy authentic Burntide?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          To help ensure product authenticity, current promotional pricing, customer support, and eligibility for the manufacturer's money-back guarantee, purchase Burntide directly from the official website.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Does Burntide include a money-back guarantee?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Yes. Official Burntide purchases are backed by a 60-day money-back guarantee. Customers should review the official refund policy for complete return instructions, eligibility requirements, and applicable terms.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          How is my Burntide order shipped?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Shipping times depend on your delivery location and carrier availability. Once your order has been processed, tracking details are generally provided so you can follow your shipment until it arrives.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Can Burntide replace diet and exercise?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          No. Burntide is intended to complement—not replace—a healthy lifestyle. Balanced nutrition, regular physical activity, adequate hydration, and quality sleep remain essential parts of long-term wellness.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          Why do customers choose Burntide?<i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer">
+          Many customers appreciate Burntide because it offers a convenient, stimulant-free daily gummy, a focused two-ingredient formula, flexible package options, secure ordering, and a generous 60-day money-back guarantee from the official website.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<div class="about-cta-section">
+
+  <h2>Start Your Wellness Journey With Burntide Today</h2>
+
+  <p>
+    Whether you're beginning a healthier lifestyle or building on your current routine, Burntide offers convenient daily nutritional support designed to complement balanced eating, regular exercise, and long-term wellness goals. Explore the official package options and choose the one that best matches your lifestyle.
+  </p>
+
+  <div class="about-cta-btns">
+
+    <a href="https://eng-burntide.com/order" class="about-cta-primary" target="_blank" rel="nofollow">
+      <i class="fa-solid fa-bag-shopping"></i> Order Official Burntide
+    </a>
+
+    <a href="https://eng-burntide.com/#ingredients" class="about-cta-ghost">
+      <i class="fa-solid fa-flask-vial"></i> View Ingredient Details
+    </a>
+
+  </div>
+
+  <div class="bottom-guarantee" style="margin-top:28px">
+
+    <div class="b-g-item">
+      <i class="fa-solid fa-shield-halved"></i> 60-Day Money-Back Guarantee
+    </div>
+
+    <div class="b-g-item">
+      <i class="fa-solid fa-truck-fast"></i> Secure &amp; Fast Delivery
+    </div>
+
+    <div class="b-g-item">
+      <i class="fa-solid fa-lock"></i> Safe Encrypted Checkout
+    </div>
+
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+
+    <div>
+      <div class="foot-logo">
+        <i class="fa-solid fa-leaf"></i> Burntide
+      </div>
+
+      <p class="foot-desc">
+        Burntide is a daily metabolism support gummy created to support healthy weight management, balanced metabolism, and everyday wellness. Formulated with Apple Cider Vinegar and BHB Salts, Burntide is designed to complement a healthy lifestyle that includes mindful nutrition, regular movement, proper hydration, and consistent wellness habits.
+      </p>
+
+      <p class="foot-disc">
+        * These statements have not been evaluated by the Food and Drug Administration (FDA). Burntide is not intended to diagnose, treat, cure, or prevent any disease. Results may vary between individuals. Consult your healthcare professional before using any dietary supplement, especially if you are pregnant, nursing, have a medical condition, or currently take prescription medications.
+      </p>
+
+      <p class="foot-disc" style="margin-top:8px">
+        <strong>Editorial Notice:</strong> All content is independently researched and created with a focus on accuracy, transparency, and providing helpful wellness information. Updated August 2026.
+      </p>
+    </div>
+
+
+    <div class="foot-col">
+      <h5 style="font-size:15px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase;color:#fff;margin-bottom:14px">Explore</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/#how-it-works">How Burntide Works</a></li>
+        <li><a href="https://eng-burntide.com/#ingredients">Burntide Ingredients</a></li>
+        <li><a href="https://eng-burntide.com/#reviews">Customer Experiences</a></li>
+        <li><a href="https://eng-burntide.com/#faq">Burntide FAQs</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5 style="font-size:15px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase;color:#fff;margin-bottom:14px">Official Store</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Official Burntide Website</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Special Offers</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Bottle Packages</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Order Burntide</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5 style="font-size:15px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase;color:#fff;margin-bottom:14px">Resources</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/about">About Burntide</a></li>
+        <li><a href="https://eng-burntide.com/about-author">About Our Editorial Team</a></li>
+        <li><a href="https://eng-burntide.com/privacy-policy">Privacy Policy</a></li>
+        <li><a href="https://eng-burntide.com/terms">Terms &amp; Conditions</a></li>
+        <li><a href="https://eng-burntide.com/affiliate-disclosure">Affiliate Disclosure</a></li>
+      </ul>
+    </div>
+
+
+  </div>
+
+
+  <div class="foot-bottom">
+
+    <p>&copy; 2026 Burntide®. All Rights Reserved.</p>
+
+<div class="foot-socials">
+  <a href="https://eng-burntide.com/order" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+  <a href="https://eng-burntide.com/order" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+  <a href="https://eng-burntide.com/order" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+  <a href="https://eng-burntide.com/order" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+</div>
+
+  </div>
+</footer>
+
+<script>
+// Mobile nav toggle
+document.getElementById('navBurger').addEventListener('click', function () {
+  const nav = document.getElementById('navLinks');
+  nav.classList.toggle('open');
+  this.querySelector('i').className = nav.classList.contains('open') ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+});
+
+// FAQ accordion (matches index pattern)
+function toggleFaq(btn) {
+  const answer = btn.nextElementSibling;
+  const isOpen = btn.classList.contains('open');
+
+  // Close all
+  document.querySelectorAll('.faq-btn.open').forEach(b => {
+    b.classList.remove('open');
+    b.nextElementSibling.classList.remove('open');
+  });
+
+  if (!isOpen) {
+    btn.classList.add('open');
+    answer.classList.add('open');
+  }
+}
+</script>
+
+</body>
+</html>

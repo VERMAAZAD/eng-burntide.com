@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>About the Author — Emily Roberts | Burntide Wellness Editorial & Research</title>
+
+<meta name="description" content="Meet Emily Roberts, the wellness researcher and editorial reviewer behind Burntide. Learn about our content standards, research approach, and commitment to creating accurate, transparent wellness information.">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+<meta name="author" content="Emily Roberts, Wellness Researcher & Content Reviewer">
+
+<link rel="canonical" href="https://eng-burntide.com/about-author">
+
+<meta property="og:type" content="profile">
+
+<meta property="og:title" content="About the Author — Emily Roberts | Burntide Wellness Editorial & Research">
+
+<meta property="og:description" content="Discover Emily Roberts' role in reviewing Burntide educational content, including ingredient research, wellness information standards, and our commitment to trustworthy consumer guidance.">
+
+<meta property="og:url" content="https://eng-burntide.com/about-author">
+
+<meta property="og:image" content="https://eng-burntide.com/assets/images/burntide-six-bottle-pack.webp">
+
+<meta property="og:site_name" content="Burntide Official">
+
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title" content="About the Author — Emily Roberts | Burntide Editorial Team">
+
+<meta name="twitter:description" content="Learn about Emily Roberts, the wellness content researcher behind Burntide, and discover our approach to creating reliable, reader-focused supplement information.">
+
+<meta name="twitter:image" content="https://eng-burntide.com/assets/images/burntide-six-bottle-pack.webp">
+
+<link rel="shortcut icon" href="./assets/images/burntide-jar-1-gummies.webp" type="image/x-icon">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Emily Roberts",
+  "jobTitle": "Health & Nutrition Research Editor",
+  "description": "Emily Roberts is a wellness researcher and editorial reviewer focused on dietary supplements, ingredient research, nutrition education, and creating clear, evidence-informed content that helps readers make informed wellness decisions.",
+  "url": "https://eng-burntide.com/about-author",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Burntide Wellness",
+    "url": "https://eng-burntide.com/"
+  },
+  "knowsAbout": [
+    "Dietary Supplements",
+    "Wellness Research",
+    "Nutrition Education",
+    "Apple Cider Vinegar",
+    "BHB & Ketone Metabolism",
+    "Weight Management",
+    "Healthy Lifestyle Practices",
+    "Supplement Safety Information"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://eng-burntide.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "About the Author",
+      "item": "https://eng-burntide.com/about-author"
+    }
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./assets/css/pages.css"/>
+<link rel="stylesheet" href="./assets/css/styles.css"/>
+
+<style>
+/* ── Author page extras ── */
+.author-hero-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 5vw 64px;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.author-avatar-large {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #D4500A 0%, #e8a020 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 72px;
+  font-weight: 900;
+  color: #fff;
+  flex-shrink: 0;
+  letter-spacing: -2px;
+  box-shadow: 0 8px 32px rgba(212,80,10,.25);
+}
+.author-hero-name {
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+.author-hero-title {
+  font-size: 18px;
+  color: #ffd7a8;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.author-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.author-meta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50px;
+  padding: 5px 13px;
+}
+.author-meta-pill i { color: #ffd7a8; font-size: 12px; }
+
+.author-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5vw 80px;
+}
+
+/* Expertise grid */
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 28px 0;
+}
+.expertise-card {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 18px;
+  text-align: center;
+  transition: transform .2s, box-shadow .2s;
+}
+.expertise-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.07);
+}
+.expertise-card i {
+  font-size: 32px;
+  color: var(--green);
+  margin-bottom: 12px;
+}
+.expertise-card h4 {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+.expertise-card p {
+  font-size: 14px;
+  color: var(--light);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Editorial standards table */
+.editorial-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 16px;
+}
+.editorial-table th {
+  text-align: left;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--green-dark);
+  padding: 10px 14px;
+  background: var(--green-light);
+  border-bottom: 2px solid #f0cba6;
+}
+.editorial-table td {
+  padding: 13px 14px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.7;
+}
+.editorial-table td:first-child {
+  font-weight: 800;
+  color: var(--text);
+  white-space: nowrap;
+  width: 30%;
+}
+.editorial-table tr:last-child td { border-bottom: none; }
+
+/* Timeline */
+.timeline {
+  position: relative;
+  padding-left: 28px;
+  margin: 24px 0;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--green), var(--amber));
+  border-radius: 2px;
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 28px;
+}
+.timeline-item:last-child { margin-bottom: 0; }
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -35px;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--green);
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 2px var(--green);
+}
+.timeline-year {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 3px;
+}
+.timeline-title {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+.timeline-desc {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* Research methodology */
+.method-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 20px 0;
+}
+.method-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+}
+.method-num {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.method-text h4 {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+.method-text p {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Disclaimer banner */
+.author-disclaimer {
+  background: var(--amber-light);
+  border: 1.5px solid var(--amber);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  margin-top: 40px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.author-disclaimer i {
+  font-size: 22px;
+  color: var(--amber);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.author-disclaimer p {
+  font-size: 15px;
+  color: #7a4a00;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 680px) {
+  .author-hero-wrap {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 40px 5vw 50px;
+  }
+  .author-avatar-large {
+    width: 140px;
+    height: 140px;
+    font-size: 52px;
+    margin: 0 auto;
+  }
+  .author-hero-meta { justify-content: center; }
+  .expertise-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .expertise-grid { grid-template-columns: 1fr; }
+  .editorial-table td:first-child { white-space: normal; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="https://eng-burntide.com/" class="nav-logo">Burntide</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="https://eng-burntide.com/#how-it-works">How It Works</a></li>
+      <li><a href="https://eng-burntide.com/#ingredients">Ingredients</a></li>
+      <li><a href="https://eng-burntide.com/#reviews">Reviews</a></li>
+      <li><a href="https://eng-burntide.com/#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="https://eng-burntide.com/order" aria-label="Order"><i class="fa-solid fa-bag-shopping"></i></a>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="page-breadcrumb">
+  <div class="page-breadcrumb-inner">
+    <a href="https://eng-burntide.com/">Home</a>
+    <i class="fa-solid fa-chevron-right"></i>
+    <span>About the Author</span>
+  </div>
+</div>
+
+<!-- AUTHOR HERO (dark bg, uses page-hero color) -->
+<div style="background:var(--green-dark)">
+  <div class="author-hero-wrap">
+
+    <div class="author-avatar-large">ER</div>
+
+    <div>
+      <div class="author-hero-name">Emily Roberts</div>
+      <div class="author-hero-title">Health &amp; Nutrition Research Editor | Evidence-Based Dietary Supplement Content Specialist</div>
+
+      <div class="author-hero-meta">
+        <span class="author-meta-pill"><i class="fa-solid fa-award"></i> Wellness Research Experience</span>
+        <span class="author-meta-pill"><i class="fa-solid fa-flask"></i> Ingredient Research Specialist</span>
+        <span class="author-meta-pill"><i class="fa-solid fa-file-lines"></i> Educational Wellness Content</span>
+        <span class="author-meta-pill"><i class="fa-solid fa-clock-rotate-left"></i> Updated: August 2026</span>
+      </div>
+
+      <p style="font-size:17px;color:#ffd7a8;line-height:1.75;margin:0">
+        Emily Roberts is a wellness researcher and editorial reviewer focused on creating clear, reliable, and reader-friendly content about dietary supplements, Apple Cider Vinegar, BHB and ketone metabolism, and healthy lifestyle choices. Her work with Burntide involves reviewing ingredient information, analyzing available research, and transforming complex wellness topics into practical guidance that is easy for readers to understand. Each piece of content follows a careful editorial approach that values accuracy, transparency, and responsible communication while helping consumers make informed decisions about their wellness journey. Emily's goal is to provide balanced educational information without unrealistic promises or unsupported health claims.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<!-- MAIN BODY -->
+<div class="author-body">
+
+<!-- About -->
+<div class="legal-section" style="margin-top:48px">
+  <h2><i class="fa-solid fa-user"></i> About The Burntide Editorial Team</h2>
+
+  <p>
+    The Burntide editorial team focuses on creating clear, helpful, and trustworthy wellness content for readers interested in healthy weight management, nutrition, lifestyle improvement, and dietary supplement education. Our content process combines ingredient research, publicly available scientific information, manufacturer details, and responsible health communication practices to provide balanced information about Burntide and related wellness topics.
+  </p>
+
+  <p>
+    Our goal is to help readers better understand wellness products without confusing marketing language or unrealistic expectations. We believe informed decisions come from transparency, accurate information, and a clear understanding of how lifestyle habits, nutrition choices, and dietary supplements can work together as part of a personal wellness routine.
+  </p>
+
+  <p>
+    The Burntide editorial process includes reviewing ingredient information, analyzing product details, checking available research, and presenting information in a simple format that everyday readers can understand. Every piece of content is created with a focus on accuracy, readability, and responsible wellness education while avoiding unsupported health promises.
+  </p>
+
+  <div class="legal-highlight">
+    <strong>Editorial Commitment:</strong> The Burntide editorial team reviews content for accuracy, clarity, transparency, and user value. Our mission is to provide reliable wellness information that helps readers make thoughtful decisions based on education and awareness.
+  </div>
+</div>
+
+
+<!-- Areas of Expertise -->
+<div class="legal-section">
+  <h2><i class="fa-solid fa-star"></i> Areas of Expertise</h2>
+
+  <p>
+    The Burntide content team specializes in researching and explaining important areas of nutrition, wellness, supplement education, and healthy lifestyle practices.
+  </p>
+
+  <div class="expertise-grid">
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-flask-vial"></i>
+      <h4>Supplement Research &amp; Analysis</h4>
+      <p>
+        Reviewing dietary supplement formulas, ingredient profiles, product information, and available research to create accurate and informative wellness resources.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-apple-whole"></i>
+      <h4>Ingredient Education</h4>
+      <p>
+        Exploring Apple Cider Vinegar, mineral-bound BHB Salts, and other nutritional components commonly used in modern metabolism support formulas.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-scale-balanced"></i>
+      <h4>Healthy Weight Management</h4>
+      <p>
+        Creating educational content about balanced nutrition, active lifestyle habits, metabolism support, and sustainable approaches to wellness goals.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-chart-line"></i>
+      <h4>Product Information Review</h4>
+      <p>
+        Evaluating product details, ingredient transparency, purchasing information, and customer-focused features through an objective editorial approach.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-book-open"></i>
+      <h4>Wellness Content Development</h4>
+      <p>
+        Turning complex nutrition topics into simple, engaging, and easy-to-follow educational content designed for everyday readers.
+      </p>
+    </div>
+
+    <div class="expertise-card">
+      <i class="fa-solid fa-shield-heart"></i>
+      <h4>Trust &amp; Editorial Standards</h4>
+      <p>
+        Following responsible publishing practices that prioritize transparency, accuracy, helpful information, and user-first content quality.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Background & Timeline -->
+<div class="legal-section">
+
+  <h2><i class="fa-solid fa-timeline"></i> Our Editorial Journey</h2>
+
+  <p>
+    Explore the milestones behind the Burntide editorial approach, from wellness research and supplement education to creating transparent, easy-to-understand content designed to help readers make informed decisions about healthy lifestyle choices.
+  </p>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-year">2019</div>
+      <div class="timeline-title">Started Exploring Nutrition &amp; Wellness Topics</div>
+      <div class="timeline-desc">
+        Began researching nutrition education, dietary supplements, ingredient information, and healthy lifestyle practices by reviewing publicly available scientific resources and trusted wellness publications.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-year">2020</div>
+      <div class="timeline-title">Developed Supplement Research Guidelines</div>
+      <div class="timeline-desc">
+        Created a structured approach for evaluating wellness products by focusing on ingredient transparency, formulation details, available research, and providing clear educational value for consumers.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-year">2021–2022</div>
+      <div class="timeline-title">Expanded Research Into Fermented &amp; Ketone-Based Ingredients</div>
+      <div class="timeline-desc">
+        Continued studying Apple Cider Vinegar, BHB and ketone metabolism, and commonly used supplement components to improve the quality of educational content.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-year">2023</div>
+      <div class="timeline-title">Created Consumer-Focused Wellness Content</div>
+      <div class="timeline-desc">
+        Published detailed wellness resources focused on supplement education, ingredient explanations, healthy habits, and practical lifestyle information written in a simple and reader-friendly format.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-year">2025</div>
+      <div class="timeline-title">Established The Burntide Editorial Framework</div>
+      <div class="timeline-desc">
+        Introduced a dedicated content review system focused on accuracy, transparency, responsible wellness communication, and creating helpful resources that support better purchasing decisions.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-year">2026</div>
+      <div class="timeline-title">Ongoing Research &amp; Content Improvements</div>
+      <div class="timeline-desc">
+        Continues reviewing new wellness information, ingredient updates, and industry developments to maintain accurate, useful, and trustworthy Burntide educational content.
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Research Methodology -->
+<div class="legal-section">
+  <h2><i class="fa-solid fa-microscope"></i> Editorial Research Methodology</h2>
+
+  <p>
+    Burntide content follows a careful research and review process designed to provide readers with accurate, transparent, and easy-to-understand wellness information. Our editorial approach focuses on helping users understand products, ingredients, and healthy lifestyle practices without relying on exaggerated claims or misleading statements.
+  </p>
+
+  <div class="method-steps">
+
+    <div class="method-step">
+      <div class="method-num">1</div>
+      <div class="method-text">
+        <h4>Product &amp; Ingredient Review</h4>
+        <p>
+          We analyze available product details, ingredient information, formulation concepts, and supporting resources to provide balanced explanations about Burntide and its wellness-focused approach.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="method-step">
+      <div class="method-num">2</div>
+      <div class="method-text">
+        <h4>Research-Based Content Development</h4>
+        <p>
+          Our content is created using publicly available research, nutrition references, manufacturer information, and reliable educational sources to maintain accuracy and clarity.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="method-step">
+      <div class="method-num">3</div>
+      <div class="method-text">
+        <h4>Transparency &amp; Information Checking</h4>
+        <p>
+          Product descriptions, ingredient details, usage information, and customer-related policies are reviewed carefully to help readers access clear and reliable information before making decisions.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="method-step">
+      <div class="method-num">4</div>
+      <div class="method-text">
+        <h4>Regular Content Maintenance</h4>
+        <p>
+          We review published pages periodically to improve accuracy, update relevant details, and ensure readers receive current information about wellness topics and product updates.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="method-step">
+      <div class="method-num">5</div>
+      <div class="method-text">
+        <h4>Responsible Editorial Practices</h4>
+        <p>
+          Burntide maintains a user-first publishing approach by separating educational information from promotional content and clearly disclosing any applicable affiliate relationships.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Editorial Standards -->
+<div class="legal-section">
+  <h2><i class="fa-solid fa-shield-halved"></i> Editorial Standards</h2>
+
+  <p>
+    The Burntide editorial team follows quality-focused publishing standards to create content that is accurate, transparent, and valuable for readers. Our goal is to explain wellness products and nutrition topics in a simple way while following responsible health communication practices and modern EEAT principles.
+  </p>
+
+  <table class="editorial-table">
+    <thead>
+      <tr>
+        <th>Editorial Principle</th>
+        <th>Our Commitment</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>Reader Education</td>
+        <td>
+          Burntide content is created to educate visitors about dietary supplements, ingredients, and wellness topics. It is intended for informational purposes and should not replace professional medical advice.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Research-Informed Information</td>
+        <td>
+          We review available research materials, ingredient references, and reliable wellness resources to provide balanced explanations without making unsupported health claims.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Content Accuracy</td>
+        <td>
+          Product information, ingredient details, and important updates are reviewed regularly to maintain reliable and useful information for visitors.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Editorial Responsibility</td>
+        <td>
+          We focus on transparent authorship, content reviews, and maintaining high-quality information standards so readers can better understand the source and purpose of published content.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Affiliate Disclosure</td>
+        <td>
+          Some pages may contain affiliate links. Any commissions received do not influence our editorial opinions, research process, or commitment to providing helpful information.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Continuous Improvement</td>
+        <td>
+          We regularly evaluate our content to improve readability, update information, and ensure Burntide resources continue meeting user expectations and quality standards.
+        </td>
+      </tr>
+
+    </tbody>
+  </table>
+</div>
+
+<!-- Sources Used -->
+<div class="legal-section">
+
+  <h2><i class="fa-solid fa-book-open"></i> Research &amp; Information Sources</h2>
+
+  <p>
+    Burntide educational content is created using a combination of reliable wellness references, publicly available research materials, ingredient information, and trusted health education resources. These sources help us provide clear, balanced, and easy-to-understand information for readers interested in nutrition, supplements, and healthy lifestyle practices.
+  </p>
+
+
+  <div class="legal-info-row">
+
+
+    <div class="legal-info-card">
+      <i class="fa-solid fa-microscope"></i>
+      <div class="legal-info-card-text">
+        <h4>Scientific Research Resources</h4>
+        <p>
+          Available scientific publications and research materials are reviewed to better understand Apple Cider Vinegar, BHB, and other wellness-related topics discussed throughout Burntide content.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="legal-info-card">
+      <i class="fa-solid fa-user-doctor"></i>
+      <div class="legal-info-card-text">
+        <h4>Health &amp; Nutrition References</h4>
+        <p>
+          Information from established health education sources and nutrition resources is considered when explaining general wellness concepts, dietary habits, and responsible supplement use.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="legal-info-card">
+      <i class="fa-solid fa-flask-vial"></i>
+      <div class="legal-info-card-text">
+        <h4>Ingredient &amp; Wellness Research</h4>
+        <p>
+          Ingredient databases and nutritional resources are reviewed to provide helpful context about the ACV and BHB ingredients commonly found in metabolism support formulas.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="legal-info-card">
+      <i class="fa-solid fa-file-circle-check"></i>
+      <div class="legal-info-card-text">
+        <h4>Product Information Standards</h4>
+        <p>
+          Product details, available manufacturer information, labeling practices, and consumer-focused guidelines are reviewed to support accurate and transparent educational content.
+        </p>
+      </div>
+    </div>
+
+
+  </div>
+
+</div>
+
+
+<!-- Contact / Corrections -->
+<div class="legal-section">
+
+  <h2><i class="fa-solid fa-envelope"></i> Editorial Feedback &amp; Corrections</h2>
+
+  <p>
+    Burntide is committed to maintaining accurate, helpful, and transparent wellness information for our readers. If you notice outdated information, incorrect details, or content that requires clarification, we welcome your feedback and suggestions.
+  </p>
+
+  <p>
+    To submit an editorial correction request, share feedback, or report information that may need review, please visit our
+    <a href="./contact-us" style="color:var(--green);font-weight:700;text-decoration:underline">
+      Contact Us
+    </a>
+    page. Please include the relevant page link and details about your concern so our editorial team can properly review the information.
+  </p>
+
+
+  <div class="legal-highlight">
+
+    <strong>Our Content Commitment:</strong>
+    Every valid correction request is carefully evaluated. When updates are needed, Burntide content is revised to improve accuracy, readability, transparency, and overall value for our readers.
+
+  </div>
+
+</div>
+
+
+<!-- FDA Disclaimer -->
+
+<div class="author-disclaimer">
+
+  <i class="fa-solid fa-triangle-exclamation"></i>
+
+  <p>
+
+    <strong>Health &amp; Educational Disclaimer:</strong>
+    The information provided on the Burntide website is intended for general educational purposes only. It is not designed to replace professional medical advice, diagnosis, or treatment from a qualified healthcare provider. Dietary supplements may work differently for different individuals. Always consult with a healthcare professional before using any supplement, especially if you are pregnant, nursing, managing a health condition, or currently taking prescription medications. Individual experiences, outcomes, and results may vary.
+
+  </p>
+
+</div>
+
+</div><!-- /author-body -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+
+    <div>
+      <div class="foot-logo">
+        <i class="fa-solid fa-shield-heart"></i> Burntide
+      </div>
+
+      <p class="foot-desc">
+        Burntide is a wellness-focused metabolism support gummy designed for individuals looking for convenient nutritional support as part of a balanced lifestyle. Formulated with Apple Cider Vinegar and BHB Salts, Burntide is intended to complement healthy eating habits, regular movement, proper hydration, and consistent daily wellness routines.
+      </p>
+
+      <p class="foot-disc">
+        * These statements have not been evaluated by the Food and Drug Administration. Burntide is not intended to diagnose, treat, cure, or prevent any disease. Information available on this website is provided for educational purposes only. Individual experiences may differ. Always consult a qualified healthcare professional before starting any dietary supplement.
+      </p>
+
+      <p class="foot-disc" style="margin-top:8px">
+        <strong>Content reviewed by:</strong> Burntide Editorial Team. Information is regularly reviewed for accuracy, transparency, and reader value. Updated: August 2026.
+      </p>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Explore Burntide</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/#how-it-works">How Burntide Works</a></li>
+        <li><a href="https://eng-burntide.com/#ingredients">Ingredient Information</a></li>
+        <li><a href="https://eng-burntide.com/#reviews">Customer Experiences</a></li>
+        <li><a href="https://eng-burntide.com/#faq">Common Questions</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Official Burntide Store</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Order Burntide</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Special Offers</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Available Packages</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Protected Checkout</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Resources</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/about">About Burntide</a></li>
+        <li><a href="https://eng-burntide.com/about-author">About Our Editorial Team</a></li>
+        <li><a href="https://eng-burntide.com/privacy-policy">Privacy Policy</a></li>
+        <li><a href="https://eng-burntide.com/terms">Terms &amp; Conditions</a></li>
+        <li><a href="https://eng-burntide.com/affiliate-disclosure">Affiliate Disclosure</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+
+  <div class="foot-bottom">
+
+    <p>&copy; 2026 Burntide®. All Rights Reserved.</p>
+
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  document.getElementById('navBurger').addEventListener('click', function () {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+</script>
+
+</body>
+</html>

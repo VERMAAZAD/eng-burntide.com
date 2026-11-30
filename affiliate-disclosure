@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Affiliate Disclosure — Burntide</title>
+<link rel="icon" type="image/webp" href="./assets/images/burntide-jar-1-gummies.webp">
+<meta name="description" content="Burntide Affiliate Disclosure — transparency about how this website earns compensation through affiliate partnerships.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://eng-burntide.com/affiliate-disclosure">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./assets/css/styles.css"/>
+<link rel="stylesheet" href="./assets/css/pages.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="https://eng-burntide.com/" class="nav-logo">Burntide</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="https://eng-burntide.com/#how-it-works">How It Works</a></li>
+      <li><a href="https://eng-burntide.com/#ingredients">Ingredients</a></li>
+      <li><a href="https://eng-burntide.com/#reviews">Reviews</a></li>
+      <li><a href="https://eng-burntide.com/#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="https://eng-burntide.com/" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="https://eng-burntide.com/" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i></a>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="page-breadcrumb">
+  <div class="page-breadcrumb-inner">
+    <a href="https://eng-burntide.com/"><i class="fa-solid fa-house" style="font-size:13px"></i> Home</a>
+    <i class="fa-solid fa-chevron-right"></i>
+    <span>Affiliate Disclosure</span>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <p class="page-eyebrow" style="color: #fff;"><i class="fa-solid fa-handshake"></i> Transparency &amp; Disclosure</p>
+  <h1>Affiliate Disclosure</h1>
+  <p class="page-hero-sub" style="color: #fff;">We believe in full transparency. This page explains our affiliate relationships and how they may affect the content on this website.</p>
+  <p class="page-updated" style="color: #fff;"><i class="fa-regular fa-calendar"></i> Last updated: August 1, 2026</p>
+</div>
+
+<!-- CONTENT -->
+<div class="legal-wrap">
+
+  <div class="toc-box">
+    <h3><i class="fa-solid fa-list"></i> Table of Contents</h3>
+    <ol>
+      <li><a href="#what-is-affiliate">What Is an Affiliate Relationship?</a></li>
+      <li><a href="#our-relationships">Our Affiliate Relationships</a></li>
+      <li><a href="#ftc-compliance">FTC Compliance</a></li>
+      <li><a href="#editorial-independence">Editorial Independence</a></li>
+      <li><a href="#how-we-earn">How We Earn Compensation</a></li>
+      <li><a href="#no-additional-cost">No Additional Cost to You</a></li>
+      <li><a href="#our-commitment">Our Commitment to You</a></li>
+      <li><a href="#questions">Questions About This Disclosure</a></li>
+    </ol>
+  </div>
+
+  <div class="legal-highlight">
+    <strong>In plain English:</strong> This website may earn a commission if you purchase Burntide through links on this site. This comes at no extra cost to you. Our opinions are always our own, and we only feature products we believe in.
+  </div>
+
+  <!-- 1 -->
+  <div class="legal-section" id="what-is-affiliate">
+    <h2><i class="fa-solid fa-circle-info"></i> 1. What Is an Affiliate Relationship?</h2>
+    <p>An affiliate relationship is a marketing arrangement in which a website earns a commission or referral fee for directing visitors to a product or service. When you click a link on this website and subsequently make a purchase, this site may receive compensation.</p>
+    <p>Affiliate marketing is a standard, legal practice widely used across the internet. Importantly, <strong>the price you pay for a product is never affected by whether or not we receive a commission</strong> — you pay the same price regardless.</p>
+  </div>
+
+  <!-- 2 -->
+  <div class="legal-section" id="our-relationships">
+    <h2><i class="fa-solid fa-link"></i> 2. Our Affiliate Relationships</h2>
+    <p>This website is affiliated with Burntide and may participate in their affiliate or referral program. This means that when you click certain links on this website and complete a qualifying purchase, we may receive a commission or compensation from the seller.</p>
+
+    <div class="aff-partner-grid">
+      <div class="aff-partner-card">
+        <i class="fa-solid fa-jar"></i>
+        <h4>Burntide</h4>
+        <p>Primary product featured on this site</p>
+      </div>
+      <div class="aff-partner-card">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <p style="font-size:14px;color:var(--muted);margin:0">Additional partner programs may be active on this site from time to time</p>
+      </div>
+    </div>
+
+    <p>Links to external websites that may involve affiliate compensation are typically identified by context (e.g., "Buy Now," "Order Here," or direct product purchase links), though we may not always mark every link explicitly. If you have questions about whether a specific link is an affiliate link, please <a href="./order" style="color:var(--green);font-weight:700">contact us</a>.</p>
+  </div>
+
+  <!-- 3 -->
+  <div class="legal-section" id="ftc-compliance">
+    <h2><i class="fa-solid fa-gavel"></i> 3. FTC Compliance</h2>
+    <p>This disclosure is provided in compliance with the United States Federal Trade Commission's guidelines on endorsements and testimonials in advertising, as set out in <strong>16 CFR Part 255</strong>.</p>
+    <p>The FTC requires that websites disclose any material connection between a reviewer or endorser and the product being promoted. A "material connection" includes financial compensation, free products, or other benefits. We are committed to complying with these regulations and ensuring that our readers are fully informed.</p>
+    <div class="legal-highlight">
+      <strong>FTC Disclosure Summary:</strong> This website has a material connection to Burntide in the form of affiliate compensation for qualifying purchases made through links on this site.
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="legal-section" id="editorial-independence">
+    <h2><i class="fa-solid fa-pen-nib"></i> 4. Editorial Independence</h2>
+    <p>Our affiliate relationships do not influence the content, reviews, or opinions presented on this website. We maintain editorial independence and strive to provide honest, accurate, and balanced information.</p>
+    <p>Key principles we follow:</p>
+    <ul>
+      <li>We do not allow compensation to influence the integrity of our content</li>
+      <li>We only feature products that we believe may genuinely benefit our readers</li>
+      <li>We aim to present information fairly, including both potential benefits and limitations</li>
+      <li>Testimonials and reviews displayed on this site reflect real customer experiences where noted</li>
+    </ul>
+  </div>
+
+  <!-- 5 -->
+  <div class="legal-section" id="how-we-earn">
+    <h2><i class="fa-solid fa-coins"></i> 5. How We Earn Compensation</h2>
+    <p>Compensation may be earned in one or more of the following ways:</p>
+    <ul>
+      <li><strong>Per-sale commission:</strong> A percentage of the sale price when a visitor purchases after clicking an affiliate link</li>
+      <li><strong>Flat referral fee:</strong> A fixed amount per qualifying action (e.g., a completed purchase or signup)</li>
+      <li><strong>Display advertising:</strong> Revenue generated through display ads served on this website by third-party advertising partners</li>
+    </ul>
+    <p>The exact commission structure varies by partnership agreement. We do not disclose specific commission rates or financial arrangements.</p>
+  </div>
+
+  <!-- 6 -->
+  <div class="legal-section" id="no-additional-cost">
+    <h2><i class="fa-solid fa-circle-dollar-to-slot"></i> 6. No Additional Cost to You</h2>
+    <p>We want to be very clear: <strong>our affiliate relationships never cost you anything extra.</strong> The prices you see on Burntide's official website are the same whether you arrive there through this site or type the URL directly.</p>
+    <p>In some cases, affiliate links may direct you to special promotional pages with discounts or bundle offers — these would only benefit you as a consumer.</p>
+  </div>
+
+  <!-- 7 -->
+  <div class="legal-section" id="our-commitment">
+    <h2><i class="fa-solid fa-shield-halved"></i> 7. Our Commitment to You</h2>
+    <p>We take transparency seriously and are committed to providing honest, trustworthy information. Here is what you can always expect from this website:</p>
+    <div class="legal-info-row">
+      <div class="legal-info-card">
+        <i class="fa-solid fa-eye"></i>
+        <div class="legal-info-card-text">
+          <h4>Full Transparency</h4>
+          <p>Clear disclosure of affiliate relationships whenever they exist</p>
+        </div>
+      </div>
+      <div class="legal-info-card">
+        <i class="fa-solid fa-star"></i>
+        <div class="legal-info-card-text">
+          <h4>Honest Content</h4>
+          <p>Opinions and information that are never distorted by financial relationships</p>
+        </div>
+      </div>
+      <div class="legal-info-card">
+        <i class="fa-solid fa-user-check"></i>
+        <div class="legal-info-card-text">
+          <h4>Reader First</h4>
+          <p>Your interests and trust always come before any commercial consideration</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="legal-section" id="questions">
+    <h2><i class="fa-solid fa-circle-question"></i> 8. Questions About This Disclosure</h2>
+    <p>If you have any questions about our affiliate relationships, how we earn compensation, or any aspect of this Affiliate Disclosure, we would be happy to answer them.</p>
+    <div class="legal-info-row">
+      <div class="legal-info-card">
+        <i class="fa-solid fa-envelope"></i>
+        <div class="legal-info-card-text">
+          <h4>Email Us</h4>
+          <p>disclosure@eng-burntide.com</p>
+        </div>
+      </div>
+      <div class="legal-info-card">
+        <i class="fa-solid fa-headset"></i>
+        <div class="legal-info-card-text">
+          <h4>Contact Form</h4>
+          <p><a href="https://eng-burntide.com/order" style="color:var(--green);font-weight:700">Send us a message →</a></p>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:20px">Thank you for taking the time to read this disclosure. We believe that an informed reader is the best kind of reader.</p>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+
+    <div>
+      <div class="foot-logo">
+        <i class="fa-solid fa-shield-heart"></i> Burntide
+      </div>
+
+      <p class="foot-desc">
+        Burntide is a daily metabolism support gummy formulated with Apple Cider Vinegar and BHB Salts, intended to complement a healthy diet and active lifestyle for adults interested in supporting their metabolism and energy levels.
+      </p>
+
+      <p class="foot-disc">
+        * These statements have not been evaluated by the Food and Drug Administration. Burntide is not intended to diagnose, treat, cure, or prevent any disease. Individual experiences may vary. Always consult a qualified healthcare professional before starting any dietary supplement.
+      </p>
+
+      <p class="foot-disc" style="margin-top:8px">
+        <strong>Content reviewed by:</strong> Emily Roberts, Health &amp; Nutrition Research Editor. Last updated: August 2026.
+      </p>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/#how-it-works">How Burntide Works</a></li>
+        <li><a href="https://eng-burntide.com/#ingredients">Burntide Ingredients</a></li>
+        <li><a href="https://eng-burntide.com/#reviews">Customer Experiences</a></li>
+        <li><a href="https://eng-burntide.com/#faq">Frequently Asked Questions</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Shop</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Official Order Page</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Current Offers</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Bottle Packages</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Get Burntide</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Resources</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/about">About Burntide</a></li>
+        <li><a href="https://eng-burntide.com/about-author">About Our Research Team</a></li>
+        <li><a href="https://eng-burntide.com/privacy-policy">Privacy Policy</a></li>
+        <li><a href="https://eng-burntide.com/terms">Terms &amp; Conditions</a></li>
+        <li><a href="https://eng-burntide.com/affiliate-disclosure">Affiliate Disclosure</a></li>
+      </ul>
+    </div>
+
+
+  </div>
+
+
+  <div class="foot-bottom">
+
+    <p>&copy; 2026 Burntide®. All Rights Reserved.</p>
+
+  </div>
+</footer>
+
+<script>
+const burger = document.getElementById('navBurger');
+const navLinks = document.getElementById('navLinks');
+burger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  burger.querySelector('i').className = navLinks.classList.contains('open') ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Privacy Policy — Burntide</title>
+<link rel="icon" type="image/webp" href="./assets/images/favicon.webp">
+<meta name="description" content="Burntide Privacy Policy — how we collect, use, and protect your personal information.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://eng-burntide.com/privacy-policy">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./assets/css/styles.css"/>
+<link rel="stylesheet" href="./assets/css/pages.css"/>
+</head>
+<body>
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="https://eng-burntide.com/" class="nav-logo">Burntide</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="https://eng-burntide.com/#how-it-works">How It Works</a></li>
+      <li><a href="https://eng-burntide.com/#ingredients">Ingredients</a></li>
+      <li><a href="https://eng-burntide.com/#reviews">Reviews</a></li>
+      <li><a href="https://eng-burntide.com/#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="https://eng-burntide.com/" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="https://eng-burntide.com/" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i></a>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="page-breadcrumb">
+  <div class="page-breadcrumb-inner">
+    <a href="https://eng-burntide.com/"><i class="fa-solid fa-house" style="font-size:13px"></i> Home</a>
+    <i class="fa-solid fa-chevron-right"></i>
+    <span>Privacy Policy</span>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <p class="page-eyebrow" style="color: #fff;"><i class="fa-solid fa-shield-halved"></i> Legal & Privacy</p>
+  <h1>Privacy Policy</h1>
+  <p class="page-hero-sub" style="color: #fff;">We're committed to protecting your personal information and being transparent about how we use it.</p>
+  <p class="page-updated" style="color: #fff;"><i class="fa-regular fa-calendar"></i> Last updated: August 1, 2026</p>
+</div>
+
+<!-- CONTENT -->
+<div class="legal-wrap">
+
+  <div class="toc-box">
+    <h3><i class="fa-solid fa-list"></i> Table of Contents</h3>
+    <ol>
+      <li><a href="#info-collect">Information We Collect</a></li>
+      <li><a href="#how-we-use">How We Use Your Information</a></li>
+      <li><a href="#sharing">Sharing of Information</a></li>
+      <li><a href="#cookies">Cookies & Tracking Technologies</a></li>
+      <li><a href="#your-rights">Your Rights & Choices</a></li>
+      <li><a href="#data-security">Data Security</a></li>
+      <li><a href="#third-party">Third-Party Links</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact-us">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <div class="legal-highlight">
+    <strong>Summary:</strong> Burntide collects only the information necessary to process your orders, improve your experience, and keep you informed about your purchases. We never sell your personal data to third parties.
+  </div>
+
+  <!-- 1 -->
+  <div class="legal-section" id="info-collect">
+    <h2><i class="fa-solid fa-database"></i> 1. Information We Collect</h2>
+    <p>When you interact with Burntide — whether by browsing our website, placing an order, or contacting our support team — we may collect certain information about you.</p>
+    <p><strong>Information you provide directly:</strong></p>
+    <ul>
+      <li>Full name and billing/shipping address</li>
+      <li>Email address and phone number</li>
+      <li>Payment information (processed securely by our payment partners — we do not store full card details)</li>
+      <li>Messages and correspondence sent through our contact forms or support channels</li>
+      <li>Reviews and feedback you voluntarily submit</li>
+    </ul>
+    <p><strong>Information collected automatically:</strong></p>
+    <ul>
+      <li>Browser type, device type, and operating system</li>
+      <li>IP address and general geographic region</li>
+      <li>Pages visited, time spent on pages, and referral source</li>
+      <li>Cookies and similar tracking technologies (see Section 4)</li>
+    </ul>
+  </div>
+
+  <!-- 2 -->
+  <div class="legal-section" id="how-we-use">
+    <h2><i class="fa-solid fa-gears"></i> 2. How We Use Your Information</h2>
+    <p>We use the information we collect to operate and improve Burntide. Specific purposes include:</p>
+    <ul>
+      <li>Processing and fulfilling your orders, including sending shipping and delivery notifications</li>
+      <li>Responding to customer service inquiries and support requests</li>
+      <li>Sending transactional emails related to your purchases</li>
+      <li>Sending promotional communications where you have opted in (you may opt out at any time)</li>
+      <li>Improving our website, products, and overall customer experience</li>
+      <li>Detecting and preventing fraudulent activity and maintaining security</li>
+      <li>Complying with applicable legal obligations</li>
+    </ul>
+    <div class="legal-highlight">
+      <strong>Marketing emails:</strong> If you have opted into our email list, you may receive product updates, offers, and wellness tips. You can unsubscribe at any time by clicking the "Unsubscribe" link in any email or by contacting our support team.
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="legal-section" id="sharing">
+    <h2><i class="fa-solid fa-share-nodes"></i> 3. Sharing of Information</h2>
+    <p>We do not sell, rent, or trade your personal information to third parties for their marketing purposes. We may share your data only in the following limited circumstances:</p>
+    <ul>
+      <li><strong>Service Providers:</strong> Trusted third-party vendors who help us operate our business (e.g., payment processors, shipping carriers, email platforms). These parties are contractually bound to use your data only as directed by us.</li>
+      <li><strong>Legal Compliance:</strong> When required by law, court order, or governmental authority.</li>
+      <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets, where the acquiring party agrees to honor this Privacy Policy.</li>
+      <li><strong>Protection of Rights:</strong> When necessary to protect the rights, property, or safety of Burntide, our customers, or the public.</li>
+    </ul>
+  </div>
+
+  <!-- 4 -->
+  <div class="legal-section" id="cookies">
+    <h2><i class="fa-solid fa-cookie-bite"></i> 4. Cookies & Tracking Technologies</h2>
+    <p>We use cookies and similar technologies to enhance your browsing experience, analyze site traffic, and improve our services. Types of cookies we use:</p>
+    <div class="legal-info-row">
+      <div class="legal-info-card">
+        <i class="fa-solid fa-circle-check"></i>
+        <div class="legal-info-card-text">
+          <h4>Essential Cookies</h4>
+          <p>Required for the website to function properly (e.g., shopping cart, login sessions).</p>
+        </div>
+      </div>
+      <div class="legal-info-card">
+        <i class="fa-solid fa-chart-line"></i>
+        <div class="legal-info-card-text">
+          <h4>Analytics Cookies</h4>
+          <p>Help us understand how visitors use our site so we can improve it.</p>
+        </div>
+      </div>
+      <div class="legal-info-card">
+        <i class="fa-solid fa-bullhorn"></i>
+        <div class="legal-info-card-text">
+          <h4>Marketing Cookies</h4>
+          <p>Used to deliver relevant advertisements and track campaign effectiveness.</p>
+        </div>
+      </div>
+    </div>
+    <p>You can control cookie preferences through your browser settings. Note that disabling certain cookies may affect website functionality.</p>
+  </div>
+
+  <!-- 5 -->
+  <div class="legal-section" id="your-rights">
+    <h2><i class="fa-solid fa-user-shield"></i> 5. Your Rights & Choices</h2>
+    <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+    <ul>
+      <li><strong>Access:</strong> Request a copy of the personal information we hold about you.</li>
+      <li><strong>Correction:</strong> Request that we correct inaccurate or incomplete information.</li>
+      <li><strong>Deletion:</strong> Request that we delete your personal data, subject to certain legal exceptions.</li>
+      <li><strong>Portability:</strong> Request your data in a structured, machine-readable format.</li>
+      <li><strong>Opt-Out:</strong> Opt out of marketing communications at any time.</li>
+      <li><strong>Restriction:</strong> Request that we restrict processing of your data in certain circumstances.</li>
+    </ul>
+    <p>To exercise any of these rights, please contact us using the details in Section 10. We will respond within 30 days.</p>
+  </div>
+
+  <!-- 6 -->
+  <div class="legal-section" id="data-security">
+    <h2><i class="fa-solid fa-lock"></i> 6. Data Security</h2>
+    <p>We implement industry-standard technical and organizational measures to protect your personal information against unauthorized access, disclosure, alteration, or destruction. These include:</p>
+    <ul>
+      <li>SSL/TLS encryption for all data transmitted between your browser and our servers</li>
+      <li>Secure payment processing via PCI-DSS compliant payment partners</li>
+      <li>Restricted internal access to personal data on a need-to-know basis</li>
+      <li>Regular security assessments and monitoring</li>
+    </ul>
+    <p>While we take these measures seriously, no system is completely immune to security threats. If you believe your data has been compromised, please contact us immediately.</p>
+  </div>
+
+  <!-- 7 -->
+  <div class="legal-section" id="third-party">
+    <h2><i class="fa-solid fa-arrow-up-right-from-square"></i> 7. Third-Party Links</h2>
+    <p>Our website may contain links to external websites or services. Burntide is not responsible for the privacy practices of those third-party sites. We encourage you to review the privacy policies of any external sites you visit.</p>
+  </div>
+
+  <!-- 8 -->
+  <div class="legal-section" id="children">
+    <h2><i class="fa-solid fa-child"></i> 8. Children's Privacy</h2>
+    <p>Burntide is intended for adults and is not directed at children under the age of 18. We do not knowingly collect personal information from minors. If we become aware that a minor has provided us with personal data, we will take steps to delete such information promptly.</p>
+  </div>
+
+  <!-- 9 -->
+  <div class="legal-section" id="changes">
+    <h2><i class="fa-solid fa-rotate"></i> 9. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology, or legal requirements. When we make material changes, we will update the "Last Updated" date at the top of this page and, where appropriate, notify you via email.</p>
+    <p>Your continued use of the Burntide website after any changes constitutes your acceptance of the revised Privacy Policy.</p>
+  </div>
+
+  <!-- 10 -->
+  <div class="legal-section" id="contact-us">
+    <h2><i class="fa-solid fa-envelope"></i> 10. Contact Us</h2>
+    <p>If you have questions, concerns, or requests related to this Privacy Policy or your personal data, please reach out to us:</p>
+    <div class="legal-info-row">
+      <div class="legal-info-card">
+        <i class="fa-solid fa-envelope"></i>
+        <div class="legal-info-card-text">
+          <h4>Email</h4>
+          <p>privacy@eng-burntide.com</p>
+        </div>
+      </div>
+      <div class="legal-info-card">
+        <i class="fa-solid fa-clock"></i>
+        <div class="legal-info-card-text">
+          <h4>Response Time</h4>
+          <p>Within 2 business days</p>
+        </div>
+      </div>
+      <div class="legal-info-card">
+        <i class="fa-solid fa-headset"></i>
+        <div class="legal-info-card-text">
+          <h4>Support Page</h4>
+          <p><a href="https://eng-burntide.com/order" style="color:var(--green);font-weight:700">Contact Support →</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+
+    <div>
+      <div class="foot-logo">
+        <i class="fa-solid fa-shield-heart"></i> Burntide
+      </div>
+
+      <p class="foot-desc">
+        Burntide is a daily metabolism support gummy formulated with Apple Cider Vinegar and BHB Salts, intended to complement a healthy diet and active lifestyle for adults interested in supporting their metabolism and energy levels.
+      </p>
+
+      <p class="foot-disc">
+        * These statements have not been evaluated by the Food and Drug Administration. Burntide is not intended to diagnose, treat, cure, or prevent any disease. Individual experiences may vary. Always consult a qualified healthcare professional before starting any dietary supplement.
+      </p>
+
+      <p class="foot-disc" style="margin-top:8px">
+        <strong>Content reviewed by:</strong> Emily Roberts, Health &amp; Nutrition Research Editor. Last updated: August 2026.
+      </p>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/#how-it-works">How Burntide Works</a></li>
+        <li><a href="https://eng-burntide.com/#ingredients">Burntide Ingredients</a></li>
+        <li><a href="https://eng-burntide.com/#reviews">Customer Experiences</a></li>
+        <li><a href="https://eng-burntide.com/#faq">Frequently Asked Questions</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Shop</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Official Order Page</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Current Offers</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Bottle Packages</a></li>
+        <li><a href="https://eng-burntide.com/order" target="_blank" rel="nofollow">Get Burntide</a></li>
+      </ul>
+    </div>
+
+
+    <div class="foot-col">
+      <h5>Resources</h5>
+      <ul>
+        <li><a href="https://eng-burntide.com/about">About Burntide</a></li>
+        <li><a href="https://eng-burntide.com/about-author">About Our Research Team</a></li>
+        <li><a href="https://eng-burntide.com/privacy-policy">Privacy Policy</a></li>
+        <li><a href="https://eng-burntide.com/terms">Terms &amp; Conditions</a></li>
+        <li><a href="https://eng-burntide.com/affiliate-disclosure">Affiliate Disclosure</a></li>
+      </ul>
+    </div>
+
+
+  </div>
+
+
+  <div class="foot-bottom">
+
+    <p>&copy; 2026 Burntide®. All Rights Reserved.</p>
+
+  </div>
+</footer>
+
+<script>
+const burger = document.getElementById('navBurger');
+const navLinks = document.getElementById('navLinks');
+burger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  burger.querySelector('i').className = navLinks.classList.contains('open') ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+});
+</script>
+</body>
+</html>
